@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rowspan and Colspan Images</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background-image: url('https://wallpaperset.com/w/full/2/8/0/521071.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      font-family: "Times New Roman", serif;
+      color: white;
+      overflow: auto;
+    }
+
+    .head {
+        text-align: center;
+        color: white;
+        font-family: "Times New Roman", serif;
+        font-size: 20px;
+        margin: 0 0 20px 0; /* remove top margin, only keep bottom spacing */
+    }
+
+    .whole_content {
+        margin: 20px auto;
+        max-width: 1200px;
+        padding: 20px;
+        background: #121212;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .content_wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 40px;
+      margin-top: 30px;
+    }
+
+    .paragraph {
+      flex: 1;
+      color: white;
+      font-family: "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.5;
+      text-align: justify;
+      
+    }
+
+    .tables {
+      flex-shrink: 0;
+    }
+
+    .whole_table {
+      overflow: hidden;
+      border: 2px solid black;   
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      outline: black solid 2px;
+    }
+
+    table {
+      border-collapse: collapse;
+      margin: 20px auto;
+      background: #171717; 
+      width: auto;
+    }
+
+    th, td {
+      border: 2px solid black;
+      padding: 0;
+      text-align: center;
+      width: 150px;
+      height: 150px;
+    }
+
+    td:not(:first-child) img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 0;
+    }
+
+    td:first-child img {
+      width: 150px;
+      height: auto;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+
+    table tr:first-child th,
+    table tr:first-child td {
+      height: 80px;
+    }
+  </style>
+</head>
+<body>
+  <div class="whole_content">
+    <div class="head">
+      <h1>Table of Games</h1>
+    </div>
+
+    <div class="content_wrapper">
+      <!-- Left paragraph -->
+      <div class="paragraph">
+        <p>The following table shows the best obtainable 
+          stuff and the hardest content that can be found in each game. There are thousands of games exist and here are some of the few games included.
+          Each item can be changed anytime depending on the updates of the game.
+        </p>
+        <p><b>All used images can redirect you to their corresponding websites for more information and are not intended for copyright use.</b></p>
+      </div>
+
+      <!-- Right table -->
+      <div class="tables">
+        <table class="whole_table">
+          <tr>
+            <th>Games</th>
+            <th colspan="2">Best Obtainable Stuff</th>
+            <th colspan="2">Hardest Content</th>
+          </tr>
+          <tr>
+            <td rowspan="2">
+                <a href="https://genshin.hoyoverse.com/en/">
+              <img src ="https://imgs.search.brave.com/g4CdZ73F7_ytc_4hL1qGWmVpML8pvZ5AmwD7AXNDsuY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdHls/ZXMucmVkZGl0bWVk/aWEuY29tL3Q1XzEy/cDRsMi9zdHlsZXMv/Y29tbXVuaXR5SWNv/bl9lc24yajlpbjR1/cmMxLnBuZw">
+                </a>
+            </td><!--Genshin-->
+            <td>
+                <a href="https://genshin-impact.fandom.com/wiki/Skirk">
+              <img src="https://imgs.search.brave.com/_TSkpxX6GhOLp4PhMbxnpHyO-UTX0uO8yqQ2lqy2Tto/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzZkL2Iy/L2RmLzZkYjJkZjZj/YWM4ZmIwZTkxYzg5/ZGY4NmY3MDZmNGMz/LmpwZw">
+                </a>
+            </td> <!--Skirk-->
+            <td>
+                <a href="https://genshin-impact.fandom.com/wiki/Nuevillette">
+              <img src="https://imgs.search.brave.com/-69vKImnbzWcVcOyPIz2IhrnaBmaKW82IqUfWdbR8sc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2JkLzAz/L2VjL2JkMDNlY2Qx/NTI2MGFjNTdmMWEx/YzA4ZmY4Yjc5YTJk/LmpwZw">
+                </a>
+            </td><!--Nuevillette-->
+            <td>
+                <a href="https://genshin-impact.fandom.com/wiki/Stygian_Onslaught">
+              <img src="https://imgs.search.brave.com/c29bK2jig0FOsPifPNWo1cjShTj3QnoeTbzRQqPF2_s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jb21p/Y2Jvb2suY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy9zaXRlcy80/LzIwMjUvMDYvR2Vu/c2hpbi1JbXBhY3Qt/U3R5Z2lhbi1PbnNs/YXVnaHQuanBnP3c9/MTAyNA">
+                </a>
+            </td><!--Stygian-->
+            <td>
+                <a href = "https://genshin-impact.fandom.com/wiki/Imaginarium_Theater">
+              <img src="https://imgs.search.brave.com/AkZd67DxNsPx8dlIFtWEO8X99ij9gdIhsZO8FNu-4QU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMuaWN5LXZlaW5z/LmNvbS93cC93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyNS8wMi9J/bWFnaW5hcml1bS10/aGVhdGVyLWdlbnNo/aW4tbGVhay1uZXdz/LWlsbHVzdHJhdGlv/bi5qcGc">
+                </a>
+            </td><!--Theater-->
+          </tr>
+          <tr>
+            <td>
+                <a href="https://genshin-impact.fandom.com/wiki/Mavuika">
+              <img src="https://imgs.search.brave.com/Z5JasYOWPp2yAFDbe79Ee_FeL-gXEFppLfzbUlXdVWU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzU4L2Zl/LzdmLzU4ZmU3ZjM3/ODg3MzA4ZDI3ZTI0/ODEyMDg5ZGZjZDky/LmpwZw">
+                </a>
+            </td><!--Mavuika-->
+            <td>
+                <a href="https://genshin-impact.fandom.com/wiki/Arlecchino">
+              <img src = "https://imgs.search.brave.com/xgIOlwCkc_JDWF50TVo3gX55bvTCEhK56BuKBVTnnO4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzhhL2Jm/L2FiLzhhYmZhYmFl/Mjc0ODU4NDgwMGQ2/ZDQ4NzQ5NjFhZjVh/LmpwZw">
+                </a>
+            </td><!--Arlecchino-->
+            <td>
+                <a href="https://genshin-impact.fandom.com/wiki/Spiral_Abyss">
+              <img src="https://imgs.search.brave.com/WVWzTiBtBbYC21qRvLWRpfMPUevoGDiQuwF0oC5G5-Q/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zaG9w/LmxkcmVzY2RuLmNv/bS9ybXMvbGQtc3Bh/Y2UvcHJvY2Vzcy9p/bWcvMTdlNWY4YjJi/NGJmNGQ4N2ExZjc2/NjhjMTdhYzE2M2Ux/NzU0NDY4NzA5Lmpw/ZWc_eC1vc3MtcHJv/Y2Vzcz1pbWFnZS9m/b3JtYXQsd2VicA">
+                </a>
+            </td><!--Spiral Abyss-->
+            <td>
+                <a href="https://genshin-impact.fandom.com/wiki/Events">
+              <img src = "https://imgs.search.brave.com/_iblBGABRyhP_dGzqKrcW3zE7Pvzd0GN_CNR7jGw9ak/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aGVy/aWFnYW1lcy5jb20v/d3AtY29udGVudC91/cGxvYWRzLzIwMjUv/MDIvaW1hZ2UtNTAw/LTEwMjR4NTM5LnBu/Zw">
+                </a>
+            </td><!--Event-->
+          </tr>
+          <tr>
+            <td rowspan="2">
+                <a href="https://terraria.wiki.gg/">
+              <img src="https://imgs.search.brave.com/EpH_hb2nt0qhX5gzd4HHIt7WGcwFLYm97xiUnuOkfbM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90ZXJy/YXJpYS53aWtpLmdn/L2ltYWdlcy81LzVh/L0FwcF9pY29uXzEu/M19VcGRhdGUucG5n/P2MzMDFlMw">
+                </a>
+            </td><!--Terraria-->
+            <td>
+                <a href="https://terraria.wiki.gg/wiki/Zenith">
+              <img src="https://imgs.search.brave.com/kbybldJWRbIs55Qce683k9qjTcbJXvYYWoFd1eFq-UM/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9zdGF0/aWMwLmdhbWVyYW50/aW1hZ2VzLmNvbS93/b3JkcHJlc3Mvd3At/Y29udGVudC91cGxv/YWRzLzIwMjEvMDkv/VGVycmFyaWEtWmVu/aXRoLVN3b3JkLVNw/bGFzaC1JbWFnZS5q/cGc_cT01MCZmaXQ9/Y3JvcCZ3PTgyNSZk/cHI9MS41">
+                </a><!--Endgame Weapons-->
+            <td>
+                <a href="https://terraria.wiki.gg/wiki/Luminite_Bar">
+              <img src="https://imgs.search.brave.com/257ProQa0voDWpNAI3dRdogq2hQtElh0JldwKSXKQmQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnJl/ZGQuaXQvM3FnbGhn/emFteTF5LnBuZw">
+                </a>
+            </td><!--Lunar Armors-->
+            <td>
+                <a href="https://terraria.wiki.gg/wiki/Lunar_Events">
+              <img src="https://imgs.search.brave.com/s_nA7piofsnU6mpARhFAfLOfuwMcFHZiAg6NmqCgtBg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9leHRl/cm5hbC1wcmV2aWV3/LnJlZGQuaXQvUnpI/MHVjVm1OZTIySWxH/U3ZNbS02X202b0xX/aHNDbk4ya01sT2h6/amMzby5qcGc_YXV0/bz13ZWJwJnM9YmI0/MWVlMTM3ZjVlOGEy/NjE2YWM5MmU4ODk1/MjdjODc2ODNhNDZl/YQ">
+                </a>
+            </td><!--Pillars-->
+            <td>
+                <a href="https://terraria.wiki.gg/wiki/Frost_Moon">
+              <img src="https://imgs.search.brave.com/Pd6o8lmvgbnh2Pd--Kf5MDL_wnKFQvPaG8hU5Hve7SU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/MTNoOWtuaXAxcXA3/MS5qcGc_d2lkdGg9/MzIwJmF1dG89d2Vi/cCZzPWRiODQyODky/MjJjOGE1NjQ0NDZh/OWU2MzEwZDk1M2Fl/YjZjMDQzOWQ">
+                </a>
+            </td><!--Frost Moon-->
+          </tr>
+          <tr>
+            <td>
+                <a href = "https://terraria.wiki.gg/wiki/Accessories">
+              <img src="https://imgs.search.brave.com/_9SDGhaymD5ZXPKNWWSxCEdT_EvHMl0ebEKuUGenlCk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMuc3RlYW11c2Vy/Y29udGVudC5jb20v/dWdjLzIwMjgzNTg4/NTU1MDM0NDQ5NzYv/MzhEOTJCQjNCODdB/MEY2NjdCODkzRDVG/NzgwQTU5QUJCNTM4/MjE3My8_aW13PTYz/NyZpbWg9MzU4Jmlt/YT1maXQmaW1wb2xp/Y3k9TGV0dGVyYm94/JmltY29sb3I9IzAw/MDAwMCZsZXR0ZXJi/b3g9dHJ1ZQ">
+                </a>
+            </td><!--Accessories-->
+            <td>
+                <a href = "https://terraria.wiki.gg/wiki/NPCs">
+              <img src="https://vgkami.com/wp-content/uploads/2023/02/terraria-guide.jpg.webp">
+                </a>
+            </td><!--NPCs-->
+            <td>
+                <a href="https://terraria.wiki.gg/wiki/Pumpkin_Moon">
+              <img src="https://imgs.search.brave.com/Oq1qduCAaGEDk9fRxiJVx2fYu6Zno3uc0wFofFZOImk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wcmV2/aWV3LnJlZGQuaXQv/cHVtcGtpbmctZGVz/ZXJ2ZXMtbW9yZS1s/b3ZlLXNvLWktZHJl/dy1oaW0tdjAtZHVj/OWhiZmx2bHljMS5q/cGVnP3dpZHRoPTY0/MCZjcm9wPXNtYXJ0/JmF1dG89d2VicCZz/PTM0MTk1MDBjMTMy/NGJkOWI4OWU0Mjg2/ZWI0ZjBkZDdmNzVk/NGE2MzU">
+                </a>
+            </td><!--Pumpkin Moon-->
+            <td>
+                <a href="https://terraria.wiki.gg/wiki/Old_One%27s_Army">
+              <img src="https://imgs.search.brave.com/pyXXe-s7Vj6Llc_KnMGgqhh-bI1LCspnUl-h1eSL_rw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9saXN0/aXVtLXJlcy5jbG91/ZGluYXJ5LmNvbS9p/bWFnZS91cGxvYWQv/d18xMjAwLGhfMTIw/MCxjX2xpbWl0LHFf/YXV0byxmX2F1dG8v/dW1ucmp6b3dqa2V3/MjZuaDdpN3AuanBn">
+                </a>
+            </td><!--Old One's Army-->
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
